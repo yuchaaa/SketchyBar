@@ -41,18 +41,18 @@
 # 	--add item network.up left \
 # 	--set network.up "${network_up[@]}"
 stats_bracket=(
-  background.color="$BACKGROUND_1"
+  background.color="$TRANSPARENT"
   background.border_color="$TRANSPARENT"
-  background.height=30
   padding_left=20
+  padding_right=20
 )
 sketchybar --add alias "iStat Menus Menubar,com.bjango.istatmenus.network" left \
   --rename "iStat Menus Menubar,com.bjango.istatmenus.network" network_alias \
   --set network_alias icon.drawing=off \
   label.drawing=off \
-  background.padding_right=0 \
+  background.padding_right=55 \
   background.padding_left=55 \
-  width=80 \
+  width=110 \
   alias.color="$WHITE"
-
+ 
 sketchybar --add bracket stats temp_alias ram_alias network_alias --set stats "${stats_bracket[@]}"

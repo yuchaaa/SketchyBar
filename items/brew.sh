@@ -4,12 +4,17 @@
 # e.g. via function in .zshrc
 
 brew=(
-	icon=􀐛
-	label=Brew
+	icon=
+	label=
 	# label.font="OperatorMono Nerd Font:Bold Italic:14.0"
 	icon.color="$BLUE"
-	padding_right=10
-	padding_left=0
+	label.color="$BLUE"
+	icon.padding.right=10
+	icon.padding.left=10
+	padding_right=5
+	padding_left=5
+	background.color="$TRANSPARENT"
+  	background.border_color="$TRANSPARENT"
 	script="$PLUGIN_DIR/brew.sh"
 )
 

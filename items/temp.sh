@@ -20,7 +20,8 @@ sketchybar --add alias "iStat Menus Menubar,com.bjango.istatmenus.sensors" left 
   --rename "iStat Menus Menubar,com.bjango.istatmenus.sensors" temp_alias \
   --set temp_alias icon.drawing=off \
   label.drawing=off \
-  background.padding_right=0 \
+  icon.font="$FONT:Regular:19.0" \
+  background.padding_right=30 \
   background.padding_left=10 \
-  width=35 \
+  width=30 \
   alias.color="$WHITE"

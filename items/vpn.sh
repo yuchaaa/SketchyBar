@@ -1,11 +1,14 @@
 #!/bin/bash
 
-sketchybar --add alias "PandaFan,Item-0" right \
-  --rename "PandaFan,Item-0" vpn_alias \
-  --set vpn_alias icon.drawing=on \
-  label.drawing=off \
-  alias.color="$WHITE" \
-  background.padding_right=0 \
-  background.padding_left=0 \
-  width=25 \
-  --subscribe vpn_alias system_woke wifi_change
+# This line ensures that any global settings or variables are available if needed.
+source "$CONFIG_DIR/colors.sh"
+
+sketchybar --add item vpn right \
+           --set vpn update_freq=10 \
+                     script="$PLUGIN_DIR/vpn.sh" \
+                     click_script="open -a 'ProtonVPN'" \
+                     icon.padding_left=10 \
+                     icon.font.size=15.0 \
+                     label.drawing=on \
+                     label.padding_left=10 \
+                     background.padding_right=5 \

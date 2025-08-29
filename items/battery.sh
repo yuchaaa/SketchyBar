@@ -14,7 +14,6 @@ status_bracket=(
 	background.color="$BACKGROUND_1"
 	background.border_color="$TRANSPARENT"
 	background.border_width=2
-	background.height=30
 )
 sketchybar --add item battery right \
 	--set battery "${battery[@]}" \

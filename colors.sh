@@ -1,35 +1,22 @@
 #!/bin/bash
 
-### Sonokai
-# export BLACK=0xff181819
-# export WHITE=0xffe2e2e3
-# export RED=0xfffc5d7c
-# export GREEN=0xff9ed072
-# export BLUE=0xff76cce0
-# export YELLOW=0xffe7c664
-# export ORANGE=0xfff39660
-# export MAGENTA=0xffb39df3
-# export GREY=0xff7f8490
-# export TRANSPARENT=0x00000000
-# export BG0=0xff2c2e34
-# export BG1=0xff363944
-# export BG2=0xff414550
+# Fairyfloss Color Palette
+export BLACK=0xff040303
+export WHITE=0xfff8f8f2
+export RED=0xfff92672
+export GREEN=0xffc2ffdf
+export BLUE=0xff6090cb
+export YELLOW=0xffffea00
+export ORANGE=0xffff857f  # Using colorBD from your .Xresources
+export MAGENTA=0xffffb8d1
+export GREY=0xff5a5475    # Using the background color from your .Xresources
+export CYAN=0xffc5a3ff
 
-### Catppuccin
-export BLACK=0xff181926
-export WHITE=0xffcad3f5
-export RED=0xffed8796
-export GREEN=0xffa6da95
-export BLUE=0xff8aadf4
-export YELLOW=0xffeed49f
-export ORANGE=0xfff5a97f
-export MAGENTA=0xffc6a0f6
-export GREY=0xff939ab7
-export CYAN=0xff94e2d5
+# Fully Transparent Backgrounds
 export TRANSPARENT=0x00000000
-export BG0=0x801e1e2e
-export BG1=0x801e1e2e
-export BG2=0x80494d64
+export BG0=0x00000000
+export BG1=0x00000000
+export BG2=0x00000000
 
 # General bar colors
 export BAR_COLOR=$BG0
